@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#C5B4FC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BekalKu">
+<title>BekalKu | Prototype Interaktif</title>
+<meta name="description" content="Prototype interaktif BekalKu: uang saku digital anak, belajarnya bareng. Kelompok 6, Pengalaman Pengguna, Telkom University Surabaya.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="splash">
+  <div class="sp-cloud c1"></div><div class="sp-cloud c2"></div>
+  <img class="sp-mas" src="assets/mas/koin_excited.png" alt="Maskot koin BekalKu">
+  <h1>BekalKu</h1>
+  <p>Uang saku digital, belajarnya bareng.</p>
+  <button id="start" class="btn green">Mulai demo</button>
+  <small>Prototype interaktif · Kelompok 6 · Pengalaman Pengguna</small>
+  <div class="sp-hill"><i></i><i></i><i></i></div>
+</div>
+
+<header id="top">
+  <div class="brand"><img src="assets/mas/koin_happy.png" alt=""><b>BekalKu</b><span>prototype</span></div>
+  <div class="pchips" id="pchips">
+    <button data-p="1"><b>P1</b> Senyap</button>
+    <button data-p="2"><b>P2</b> Susut</button>
+    <button data-p="3"><b>P3</b> Satu ketukan</button>
+  </div>
+  <div class="tools">
+    <button id="bSkenario" title="Skenario demo">Skenario</button>
+    <button id="bPrinsip" title="Prinsip desain">Prinsip</button>
+    <button id="bSound" title="Suara" aria-label="Suara">🔊</button>
+    <button id="bReset" title="Mulai ulang">Reset</button>
+  </div>
+</header>
+
+<div class="rolebar" id="rolebar">
+  <button data-r="anak" class="on">Rino (Anak)<i></i></button>
+  <button data-r="ibu">Ibu<i></i></button>
+</div>
+
+<main id="stage">
+  <section class="dev" data-dev="anak">
+    <div class="cap"><b>HP Rino</b> <span>anak, 11 tahun</span></div>
+    <div class="phone" id="phone-anak"></div>
+  </section>
+  <div class="link" id="link"><i></i><span>real-time</span></div>
+  <section class="dev" data-dev="ibu">
+    <div class="cap"><b>HP Ibu</b> <span>orang tua</span></div>
+    <div class="phone" id="phone-ibu"></div>
+  </section>
+</main>
+
+<div id="sheet" class="sheet" hidden><div class="card"><button class="x" id="sheetX" aria-label="Tutup">×</button><div id="sheetBody"></div></div></div>
+<canvas id="fx"></canvas>
+
+<script src="js/core.js"></script>
+<script src="js/anak.js"></script>
+<script src="js/ibu.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

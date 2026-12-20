@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#E8F3FF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="BekalKu">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<title>BekalKu</title>
+<link rel="manifest" href="manifest-app.json">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="app">
+<div id="splash">
+  <div class="sp-cloud c1"></div><div class="sp-cloud c2"></div>
+  <img class="sp-mas" src="assets/mas/koin_excited.png" alt="">
+  <h1>BekalKu</h1>
+  <p>Uang saku digital, belajarnya bareng.</p>
+  <button id="start" class="btn green">Mulai</button>
+  <div class="sp-hill"><i></i><i></i><i></i></div>
+</div>
+<div id="role" class="out">
+  <h2>Kamu masuk sebagai siapa?</h2>
+  <button class="rc p" data-role="ibu"><div><b>Orang tua</b><span>Atur jatah, terima rekap, setujui permintaan.</span></div><img src="assets/mas/uang_explaining.png" alt=""></button>
+  <button class="rc k" data-role="anak"><div><b>Anak</b><span>Bayar dengan QRIS dan lihat sisa jatahmu.</span></div><img src="assets/mas/koin_excited.png" alt=""></button>
+  <p class="tip">Mau coba dua peran sekaligus? Buka halaman ini di dua jendela berdampingan dan pilih peran berbeda. Keduanya terhubung langsung.</p>
+</div>
+<div id="app"><div class="phone" id="phone"></div></div>
+<canvas id="fx"></canvas>
+<script src="js/core.js"></script>
+<script src="js/anak.js"></script>
+<script src="js/ibu.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

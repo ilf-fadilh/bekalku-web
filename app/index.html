@@ -2,48 +2,12 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<base href="../">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<meta name="theme-color" content="#CFE6FF">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="BekalKu">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="refresh" content="0;url=../app.html">
 <title>BekalKu</title>
-<link rel="manifest" href="app/manifest.json">
-<link rel="icon" href="assets/icon-192.png">
-<link rel="apple-touch-icon" href="assets/icon-192.png">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="app/app.css">
+<script>location.replace('../app.html'+location.search+location.hash);</script>
 </head>
-<body class="app">
-<div id="frame">
-  <div id="splash">
-    <img class="sp-mas" src="assets/mas/koin_excited.png" alt="Maskot koin BekalKu">
-    <h1>BekalKu</h1>
-    <p>Siapa yang mau masuk?</p>
-    <button class="btn green" data-user="anak">Masuk sebagai Rino (Anak)</button>
-    <button class="btn lilac" data-user="ibu">Masuk sebagai Ibu</button>
-    <button class="btn sm" id="install" hidden>Pasang di HP</button>
-    <small id="ios" hidden>iPhone: ketuk Bagikan, lalu “Tambahkan ke Layar Utama”.</small>
-  </div>
-  <div id="bar"><button id="who"></button></div>
-  <main id="stage">
-    <section class="dev" data-dev="anak"><div class="phone" id="phone-anak"></div></section>
-    <section class="dev" data-dev="ibu"><div class="phone" id="phone-ibu"></div></section>
-  </main>
-  <button id="notif" hidden></button>
-  <div id="menu" hidden><div class="card">
-    <button class="btn green" id="swap"></button>
-    <button class="btn" id="snd">Suara: nyala</button>
-    <button class="btn" id="reset">Ulang data demo</button>
-    <button class="btn" id="out">Keluar</button>
-  </div></div>
-</div>
-<div id="link" hidden></div>
-<canvas id="fx"></canvas>
-<script src="js/core.js"></script>
-<script src="js/anak.js"></script>
-<script src="js/ibu.js"></script>
-<script src="app/app.js"></script>
+<body style="font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;margin:0;background:#E8F3FF;color:#1F0D3D">
+<p>Mengalihkan ke <a href="../app.html" style="color:#15A866;font-weight:700">BekalKu</a>…</p>
 </body>
 </html>
